@@ -82,7 +82,8 @@ The `.bat` files run the long steps in a visible window and log to `outputs/`.
 | 2. Duplicate audit and duplicate-free split v2 | `s18_internal_dupes.py`, `s19_split_v2.py` | Methods: evaluation |
 | 3. Frozen embeddings and SAM lesion masks | `s02_embed.py`, `s09_masks.py`, `s10_inputs.py` | Methods: models |
 | 4. GWO–PSO feature selection (training folds only) | `s03_fs.py` | Methods: feature selection |
-| 5. Original model under four protocols, ablation | `s04_models.py`, `s06_tweaks.py` | Results: leakage |
+| 5. Original model under four evaluation protocols, ablation | `s04_models.py` | Results: evaluation protocol (Table 2); Suppl. Table S4 |
+| 5b. Tuned original model (T1–T5) | `s06_tweaks.py` | Results: test (Table 3) |
 | 6. Improved MobileNetV2 and CV screens | `s12_train.py` (`s12_configs.py`), `s21`, `s27`, `s29`, `s30` | Results; Suppl. Table S3 |
 | 7. Photo-context set transformer, ensemble selection on CV | `s13_context.py`, `s15_ensemble.py`, `s40`–`s47` | Methods: context model |
 | 8. One-time test on split v2 | `s22_final_v2.py`, `s34_test_backbones.py`, `s37_posthoc_context.py` | Results: test |

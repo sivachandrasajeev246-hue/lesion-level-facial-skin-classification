@@ -1,0 +1,15 @@
+{
+  "end-to-end vs main recipe, colour aug (c2_caug)": {
+    "delta_macro_f1": -0.022668122978088512,
+    "ci95_low": -0.05121084217667803,
+    "ci95_high": 0.004032315232738306,
+    "p_le_0": 0.942
+  },
+  "end-to-end vs main recipe, no colour aug (c0_v2_base)": {
+    "delta_macro_f1": -0.018071462683258765,
+    "ci95_low": -0.04626120722109105,
+    "ci95_high": 0.009522610194143548,
+    "p_le_0": 0.8795
+  },
+  "promising": false
+}

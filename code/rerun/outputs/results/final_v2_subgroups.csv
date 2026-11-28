@@ -1,0 +1,57 @@
+breakdown,group,n,model,accuracy,macro_f1
+lesion_size,large(>=64px),282,"Paper model, frozen (Full)",0.9199,0.4938
+lesion_size,large(>=64px),282,"Paper model, frozen CNN-only (A1)",0.9099,0.4157
+lesion_size,large(>=64px),282,Paper model + T1-T5,0.9113,0.4715
+lesion_size,large(>=64px),282,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",0.9348,0.5142
+lesion_size,large(>=64px),282,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",0.9397,0.6489
+lesion_size,large(>=64px),282,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),0.922,0.6198
+lesion_size,large(>=64px),282,Ablation: improved MobileNetV2 without handcrafted features,0.934,0.6077
+lesion_size,small(<64px),2532,"Paper model, frozen (Full)",0.7251,0.4279
+lesion_size,small(<64px),2532,"Paper model, frozen CNN-only (A1)",0.7078,0.4281
+lesion_size,small(<64px),2532,Paper model + T1-T5,0.7557,0.5114
+lesion_size,small(<64px),2532,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",0.8025,0.6456
+lesion_size,small(<64px),2532,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",0.8465,0.6793
+lesion_size,small(<64px),2532,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),0.8129,0.5946
+lesion_size,small(<64px),2532,Ablation: improved MobileNetV2 without handcrafted features,0.8176,0.6363
+skin_tone_ITA,brown/dark(<10),942,"Paper model, frozen (Full)",0.7824,0.6512
+skin_tone_ITA,brown/dark(<10),942,"Paper model, frozen CNN-only (A1)",0.7669,0.5922
+skin_tone_ITA,brown/dark(<10),942,Paper model + T1-T5,0.7981,0.7168
+skin_tone_ITA,brown/dark(<10),942,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",0.8282,0.7522
+skin_tone_ITA,brown/dark(<10),942,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",0.886,0.802
+skin_tone_ITA,brown/dark(<10),942,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),0.8454,0.7618
+skin_tone_ITA,brown/dark(<10),942,Ablation: improved MobileNetV2 without handcrafted features,0.8389,0.7556
+skin_tone_ITA,intermediate(28-41),526,"Paper model, frozen (Full)",0.735,0.6869
+skin_tone_ITA,intermediate(28-41),526,"Paper model, frozen CNN-only (A1)",0.7122,0.6625
+skin_tone_ITA,intermediate(28-41),526,Paper model + T1-T5,0.7616,0.7187
+skin_tone_ITA,intermediate(28-41),526,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",0.8289,0.7886
+skin_tone_ITA,intermediate(28-41),526,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",0.8555,0.8007
+skin_tone_ITA,intermediate(28-41),526,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),0.8262,0.7519
+skin_tone_ITA,intermediate(28-41),526,Ablation: improved MobileNetV2 without handcrafted features,0.8376,0.8011
+skin_tone_ITA,light(41-55),448,"Paper model, frozen (Full)",0.7348,0.5715
+skin_tone_ITA,light(41-55),448,"Paper model, frozen CNN-only (A1)",0.7192,0.5552
+skin_tone_ITA,light(41-55),448,Paper model + T1-T5,0.7513,0.6137
+skin_tone_ITA,light(41-55),448,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",0.8058,0.6388
+skin_tone_ITA,light(41-55),448,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",0.8612,0.7363
+skin_tone_ITA,light(41-55),448,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),0.8308,0.6269
+skin_tone_ITA,light(41-55),448,Ablation: improved MobileNetV2 without handcrafted features,0.8317,0.6654
+skin_tone_ITA,nan,45,"Paper model, frozen (Full)",1.0,1.0
+skin_tone_ITA,nan,45,"Paper model, frozen CNN-only (A1)",0.9911,0.9892
+skin_tone_ITA,nan,45,Paper model + T1-T5,0.9556,0.9504
+skin_tone_ITA,nan,45,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",1.0,1.0
+skin_tone_ITA,nan,45,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",1.0,1.0
+skin_tone_ITA,nan,45,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),1.0,1.0
+skin_tone_ITA,nan,45,Ablation: improved MobileNetV2 without handcrafted features,0.9911,0.9892
+skin_tone_ITA,tan(10-28),600,"Paper model, frozen (Full)",0.7297,0.6233
+skin_tone_ITA,tan(10-28),600,"Paper model, frozen CNN-only (A1)",0.7073,0.5865
+skin_tone_ITA,tan(10-28),600,Paper model + T1-T5,0.7777,0.6256
+skin_tone_ITA,tan(10-28),600,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",0.829,0.7233
+skin_tone_ITA,tan(10-28),600,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",0.844,0.7059
+skin_tone_ITA,tan(10-28),600,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),0.8167,0.6394
+skin_tone_ITA,tan(10-28),600,Ablation: improved MobileNetV2 without handcrafted features,0.8357,0.7516
+skin_tone_ITA,very light(>55),253,"Paper model, frozen (Full)",0.6316,0.5288
+skin_tone_ITA,very light(>55),253,"Paper model, frozen CNN-only (A1)",0.6348,0.527
+skin_tone_ITA,very light(>55),253,Paper model + T1-T5,0.6791,0.5801
+skin_tone_ITA,very light(>55),253,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",0.6957,0.6064
+skin_tone_ITA,very light(>55),253,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",0.7375,0.6429
+skin_tone_ITA,very light(>55),253,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),0.7115,0.6068
+skin_tone_ITA,very light(>55),253,Ablation: improved MobileNetV2 without handcrafted features,0.7281,0.6325

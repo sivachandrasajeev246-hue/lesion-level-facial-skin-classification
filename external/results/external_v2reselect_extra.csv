@@ -1,0 +1,5 @@
+set,model,subset,n_rois,agree_classes,coarse_acc,coarse_mF1,coarse_ci95_low,coarse_ci95_high,agree_mF1,agree_ci95_low,agree_ci95_high,ens_coarse_acc,ens_coarse_mF1,ens_agree_mF1
+v2reselect,"Context ensemble, v2-CV re-selected",main,390,blackhead+freckle+skinredness,0.9836,0.9761,0.9514,0.9937,0.8132,0.6562,0.9082,0.9897,0.9858,0.8101
+v2reselect,"Context ensemble, v2-CV re-selected",acne04,633,blackhead,0.9994,0.9997,0.9992,1.0,0.6928,0.6305,0.7489,1.0,1.0,0.7327
+v2reselect,"Context ensemble, v2-CV re-selected",all,1023,blackhead+freckle+skinredness,0.9934,0.9773,0.9547,0.9924,0.8608,0.8259,0.8939,0.9961,0.9874,0.878
+v2reselect,"Context ensemble, v2-CV re-selected",main+whiteheads,566,blackhead+freckle+skinredness,0.9887,0.9775,0.9562,0.9936,0.81,0.6579,0.9069,0.9929,0.9867,0.8101

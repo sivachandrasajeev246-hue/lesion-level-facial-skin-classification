@@ -1,0 +1,7 @@
+class,lesions,det_recall_iou50,det_recall_iou30,matched,acc_matched_detector_box,acc_matched_hand_box
+acne,1535,0.3993,0.5798,613,0.9592,0.9576
+blackhead,153,0.1895,0.2288,29,0.0345,0.1724
+darkspot,220,0.2182,0.3409,48,0.2292,0.25
+freckle,184,0.7283,0.8098,134,1.0,1.0
+nodules,641,0.3105,0.3713,199,0.7437,0.7739
+skinredness,81,0.4691,0.7407,38,1.0,1.0

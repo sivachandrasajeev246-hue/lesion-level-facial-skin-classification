@@ -1,0 +1,24 @@
+{
+  "ranking": {
+    "v2_ctx_set_s_sog": 0.7565,
+    "v2_ctx_set_b": 0.7562,
+    "v2_ctx_set_s_l3": 0.7529,
+    "v2_ctx_set": 0.7514,
+    "v2_ctx_set_s_cnx": 0.7471,
+    "v2_ctx_set_cnx": 0.7337,
+    "v2_ctx_set_full": 0.6781
+  },
+  "chosen_k": 2,
+  "chosen": [
+    "v2_ctx_set_b",
+    "v2_ctx_set_s_sog"
+  ],
+  "chosen_oof_mF1": 0.7703,
+  "same_as_s22": false,
+  "oof context (chosen) vs crop-only, macro-F1": {
+    "delta_macro_f1": 0.062173494578510624,
+    "ci95_low": 0.040542307754216245,
+    "ci95_high": 0.08446914390379133,
+    "p_le_0": 0.0
+  }
+}

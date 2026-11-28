@@ -1,0 +1,87 @@
+{
+  "written": "2026-10-29, before any external evaluation",
+  "cohort": "Facial Skin (Roboflow ycphacks24bullets v2, MIT) after s17 dedup: 636 photos; test-only, never used for training, tuning or model choice",
+  "preprocessing": "photo stretched to 640x640 (as our Roboflow export); YOLO boxes; inputs rebuilt with s01/s09/s10/s11 code; frozen embeddings in fp32 on CPU",
+  "label_map": {
+    "papules": "acne",
+    "pustules": "acne",
+    "blackheads": "blackhead",
+    "blackhead": "blackhead",
+    "dark spot": "darkspot",
+    "darkspot": "darkspot",
+    "freckle": "freckle",
+    "nodules": "nodules",
+    "skinredness": "skinredness"
+  },
+  "sensitivity_only": {
+    "whiteheads": "acne",
+    "whitehead": "acne"
+  },
+  "excluded_classes": [
+    "3",
+    "Dark Circle",
+    "Dark circle",
+    "Eyebag",
+    "acne scar",
+    "melasma",
+    "vascular",
+    "wrinkle"
+  ],
+  "subsets": {
+    "main": "non-ACNE04 photos (headline)",
+    "acne04": "ACNE04 clinical photos (possible patient overlap)",
+    "all": "both",
+    "main+whiteheads": "main, with whitehead boxes added as acne (sensitivity)"
+  },
+  "metrics": "accuracy; macro-F1 over the classes present in the subset; per-class F1; 5-seed mean and 5-seed probability ensemble; photo-clustered bootstrap 95% CI (2000) of the seed-mean macro-F1",
+  "model_sets": {
+    "v1": {
+      "source": "code/rerun/outputs/results/final_preregistration.json",
+      "models": {
+        "Context arm: set transformer ensemble (DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)": [
+          "ctx:ctx_set_s_sog",
+          "ctx:ctx_set_cnx",
+          "ctx:ctx_set_s_l3"
+        ],
+        "Crop-only arm: frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP ensemble": [
+          "ctx:ctx_noctx",
+          "ctx:ctx_noctx_s_cnx"
+        ],
+        "Improved paper model: MobileNetV2 fine-tune, dual crop + core features + LA loss + group weights": [
+          "ft:p2b_mnv2_dual"
+        ]
+      },
+      "baselines": [
+        "Paper model, frozen (Full)",
+        "Paper model, frozen CNN-only (A1)"
+      ]
+    },
+    "v2": {
+      "source": "code/rerun/outputs/results/final_v2_preregistration.json",
+      "models": {
+        "Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug": [
+          "ft:v2_mnv2_dual"
+        ],
+        "Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)": [
+          "ctx:v2_ctx_set_s_sog",
+          "ctx:v2_ctx_set_cnx",
+          "ctx:v2_ctx_set_s_l3"
+        ],
+        "Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP)": [
+          "ctx:v2_ctx_noctx",
+          "ctx:v2_ctx_noctx_s_cnx"
+        ],
+        "Ablation: improved MobileNetV2 without handcrafted features": [
+          "ft:v2_mnv2_dual_nohc"
+        ]
+      },
+      "baselines": [
+        "Paper model, frozen (Full)",
+        "Paper model, frozen CNN-only (A1)"
+      ]
+    }
+  },
+  "baselines": "frozen MobileNetV2 + GWO-PSO head (s04 Full) and CNN-only head (A1), retrained with SEEDS on the set's training split (folds != 0)",
+  "not_evaluated": "Paper model + T1-T5: its fine-tuned weights were never saved (s06 / s22 keep predictions)",
+  "rule": "each model set is evaluated once; evaluate refuses to overwrite its results file"
+}

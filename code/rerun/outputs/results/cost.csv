@@ -1,0 +1,12 @@
+part,config,params_M,trainable_M,n_hc,gflops,cpu_b1_ms,cpu_b64_ms,cuda_b1_ms,cuda_b64_ms,train_min,threads,note
+Improved MobileNetV2 (main),c2_caug,2.92,2.38,28.0,1.199,72.727,29.892,4.509,2.109,,12,"dual crop, 28 handcrafted; eval uses flip TTA (x2)"
+"MobileNetV2, no handcrafted",fx_nohc,2.55,2.01,0.0,1.199,70.728,29.573,4.318,2.109,,12,"dual crop, 0 handcrafted; eval uses flip TTA (x2)"
+EfficientNet-B0,bb_effb0,4.71,3.74,28.0,1.54,90.632,31.82,6.62,2.601,,12,"dual crop, 28 handcrafted; eval uses flip TTA (x2)"
+DINOv2-S,bb_dinov2,21.87,10.89,28.0,22.06,178.642,112.73,11.455,8.928,,12,"dual crop, 28 handcrafted; eval uses flip TTA (x2)"
+ConvNeXt-T,bb_convnext,28.26,19.51,28.0,17.82,239.497,96.172,9.424,7.392,,12,"dual crop, 28 handcrafted; eval uses flip TTA (x2)"
+Swin-T,bb_swin,27.96,19.36,28.0,17.96,348.788,100.987,11.886,9.474,,12,"dual crop, 28 handcrafted; eval uses flip TTA (x2)"
+s13 set transformer (context head only),v2_ctx_set_s_sog,0.386,0.386,40.0,0.00024,0.2524,0.027,0.1389,0.0125,,12,"photo of 6 ROI tokens, 768-d DINOv2-S (2 crops, frozen) + 40 tabular; add the frozen DINOv2-S embedder (no-head row of DINOv2-S, ~same cost) and handcrafted/SAM rows; final context ensemble = 3 members (2x DINOv2-S, 1x ConvNeXt-T)"
+s01 colour moments + GLCM (36 feats),handcrafted(),,,,,52.168,,,,,12,"median of 100 real ROIs, 1 thread (numpy/skimage); only 7 are used (GWO-PSO)"
+s10 crops + geom/shape/contrast feats,s10_inputs,,,,,2.162,,,,,12,median of 100 ROIs; needs the SAM mask; mask unpacking excluded
+s09 SAM ViT-B masks (per photo / ROIs),facebook/sam-vit-base,93.74,0.0,,172.004,914.265,,,,,12,"5167 ms/photo on CPU fp32 (mean of 3 photos, 30 ROIs), amortised over 5.65 ROIs/photo; encoder GFLOPs/photo 972; pipeline ran it on GPU fp16"
+"s03 GWO-PSO selection (one-off, training)",hybrid_bal_wf1,,,,,,,,,42.5,12,"read from outputs/feature_selection (not re-run): 42.5 min, 214 fitness evals (3-fold RF), 7 features kept; other variants: gwo_bal_wf1 12.7 min, hybrid_bal_mf1 8.3 min, hybrid_fusion_mf1 16.4 min, hybrid_imb_wf1 6.0 min, pso_bal_wf1 8.5 min; zero cost at inference"

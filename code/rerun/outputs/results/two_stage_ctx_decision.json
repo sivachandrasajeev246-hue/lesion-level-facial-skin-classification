@@ -1,0 +1,21 @@
+{
+  "two-stage context - two-stage, no context (control)": {
+    "delta_macro_f1": 0.06438534705029886,
+    "ci95_low": 0.04179272053339233,
+    "ci95_high": 0.08589424566497011,
+    "p_le_0": 0.0
+  },
+  "two-stage context - MobileNetV2 recipe, no colour jitter (stage 1 alone, seed 42)": {
+    "delta_macro_f1": 0.05193441052103698,
+    "ci95_low": 0.03240006435431066,
+    "ci95_high": 0.06921146943105684,
+    "p_le_0": 0.0
+  },
+  "two-stage context - frozen context pair (s40, current best)": {
+    "delta_macro_f1": -0.016089383062224405,
+    "ci95_low": -0.031713388175446326,
+    "ci95_high": 0.0006256121705945708,
+    "p_le_0": 0.971
+  },
+  "adopt": false
+}

@@ -1,0 +1,21 @@
+model,turn,lesions,accuracy,macro_f1,weighted_f1
+Improved MobileNetV2 (main),0,2814,0.8122,0.7582,0.8171
+Improved MobileNetV2 (main),1,4055,0.6948,0.6907,0.6948
+Improved MobileNetV2 (main),2,2789,0.7736,0.658,0.8101
+Improved MobileNetV2 (main),3,2733,0.7021,0.6742,0.721
+Improved MobileNetV2 (main),4,2738,0.7581,0.7403,0.7592
+Ablation: without handcrafted features,0,2814,0.8265,0.7701,0.83
+Ablation: without handcrafted features,1,4055,0.6949,0.6928,0.6952
+Ablation: without handcrafted features,2,2789,0.7686,0.6457,0.8046
+Ablation: without handcrafted features,3,2733,0.7222,0.6994,0.7371
+Ablation: without handcrafted features,4,2738,0.762,0.7471,0.7655
+Context ensemble (nested selection),0,2814,0.8444,0.7683,0.84
+Context ensemble (nested selection),1,4055,0.7624,0.7369,0.7527
+Context ensemble (nested selection),2,2789,0.8681,0.7282,0.8824
+Context ensemble (nested selection),3,2733,0.8103,0.7521,0.8101
+Context ensemble (nested selection),4,2738,0.8245,0.7853,0.829
+Crop-only ensemble,0,2814,0.8192,0.7496,0.8191
+Crop-only ensemble,1,4055,0.7297,0.6907,0.718
+Crop-only ensemble,2,2789,0.8348,0.6808,0.8549
+Crop-only ensemble,3,2733,0.7308,0.6988,0.7398
+Crop-only ensemble,4,2738,0.7633,0.7362,0.7667

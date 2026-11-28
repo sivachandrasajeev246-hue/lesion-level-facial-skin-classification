@@ -1,0 +1,10 @@
+{
+  "written": "2026-11-04, before any inner model, embedding or set-transformer run of this step",
+  "stage 1": "improved MobileNetV2 recipe without colour jitter (s12 config c0_v2_base), seed 42; features = backbone output of both crops (2 x 1280), flip-TTA averaged",
+  "nesting": "for outer fold k: fold-k rows embedded by the c0_v2_base CV model of fold k; each other CV fold j embedded by an inner model trained on the two remaining CV folds (exclude_fold=k, eval fold j)",
+  "stage 2": "s13 set transformer, default settings (d 128, 2 layers, gwo+geom+shape+contrast + photoctx tabular, LA loss), 5 seeds; control: the same without context (per-lesion MLP)",
+  "data": "split v2 CV folds 1-4; fold_v2 0 (test) is never embedded or scored",
+  "metric": "pooled out-of-fold macro-F1 (seed-averaged probabilities); photo-bootstrap 95% CI of differences",
+  "rule": "adopt only if the two-stage context model beats the frozen context pair (s40: DINOv2-B + DINOv2-S/SoG) by >= +0.01 AND the 95% CI lower bound is > 0; other comparisons are descriptive",
+  "after": "no test-fold evaluation in this step; the user decides afterwards"
+}

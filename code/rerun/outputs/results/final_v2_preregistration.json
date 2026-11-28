@@ -1,0 +1,50 @@
+{
+  "written": "2026-10-29, before any split-v2 final training or v2 test evaluation",
+  "split": "v2 (outputs/split_v2.csv); test = fold_v2 0",
+  "seeds": "common.SEEDS (5)",
+  "main_model": "Improved MobileNetV2",
+  "models": {
+    "Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug": {
+      "arm": "crop-only (paper backbone)",
+      "members": [
+        "ft:v2_mnv2_dual"
+      ]
+    },
+    "Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)": {
+      "arm": "context",
+      "members": [
+        "ctx:v2_ctx_set_s_sog",
+        "ctx:v2_ctx_set_cnx",
+        "ctx:v2_ctx_set_s_l3"
+      ]
+    },
+    "Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP)": {
+      "arm": "crop-only",
+      "members": [
+        "ctx:v2_ctx_noctx",
+        "ctx:v2_ctx_noctx_s_cnx"
+      ]
+    },
+    "Ablation: improved MobileNetV2 without handcrafted features": {
+      "arm": "ablation",
+      "members": [
+        "ft:v2_mnv2_dual_nohc"
+      ]
+    }
+  },
+  "baselines": [
+    "Paper model, frozen (Full)",
+    "Paper model, frozen CNN-only (A1)",
+    "Paper model + T1-T5"
+  ],
+  "comparisons": [
+    [
+      "Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",
+      "Ablation: improved MobileNetV2 without handcrafted features"
+    ],
+    [
+      "Paper model, frozen (Full)",
+      "Paper model, frozen CNN-only (A1)"
+    ]
+  ]
+}

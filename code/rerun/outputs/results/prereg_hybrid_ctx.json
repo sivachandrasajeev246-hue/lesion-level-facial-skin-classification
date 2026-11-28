@@ -1,0 +1,11 @@
+{
+  "written": "2026-11-04, before any hybrid ensemble score or hybrid-feature run",
+  "variants": {
+    "A ensemble": "equal-weight mean of out-of-fold probabilities: s40 v2_ctx_set_b + v2_ctx_set_s_sog (5 seeds each) + s44 two-stage MobileNetV2 context (5 seeds); no training, no weights tuned",
+    "B features": "s13 set transformer (default settings, gwo+geom+shape+contrast+sog + photoctx tabular), tokens = s44 nested fine-tuned MobileNetV2 features (2560) + DINOv2-S and DINOv2-B embeddings of both crops (2 x 384 + 2 x 768); 5 seeds"
+  },
+  "data": "split v2 CV folds 1-4; fold_v2 0 (test) is never scored in this step",
+  "metric": "pooled out-of-fold macro-F1; photo-bootstrap 95% CI of the difference to the s40 frozen pair",
+  "rule": "take the variant with the higher out-of-fold macro-F1; adopt it only if it beats the s40 pair by >= +0.01 AND the 95% CI lower bound is > 0; otherwise drop both",
+  "after": "no test-fold evaluation in this step; the user decides afterwards"
+}

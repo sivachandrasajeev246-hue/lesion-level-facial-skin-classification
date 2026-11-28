@@ -1,0 +1,14 @@
+{
+  "written": "2026-11-04, before any C1/C2 score of this step was computed",
+  "pool": "every set-transformer context model trained on split v2 CV with 5 seeds x 4 folds in s40-s46 (13 fixed configs + s44 two-stage + s46 hybrid features = 15 models); excluded: no-context controls and the stopped single-seed end-to-end model (s42)",
+  "variants": {
+    "C1": "equal-weight mean of seed-averaged probabilities of all pool models",
+    "C2": "StandardScaler + LogisticRegression(C=0.1, class_weight='balanced', max_iter=5000) on the concatenated log-probabilities of all pool models; fitted per outer fold on the other three folds",
+    "C1+b, C2+b": "per-class logit offsets (s12 tune_bias, grid -2..2) fitted per outer fold on the other three folds only (C2+b: on inner out-of-fold stacker predictions)"
+  },
+  "known_before": "nested bias tuning of single models / the s40 pair was already printed in earlier screens (pair 0.770 -> 0.763); stated here for disclosure",
+  "data": "split v2 CV folds 1-4; fold_v2 0 (test) is never scored in this step",
+  "metric": "pooled out-of-fold macro-F1; photo-bootstrap 95% CI (2000 resamples) of the difference to the s40 pair",
+  "rule": "take the variant with the highest out-of-fold macro-F1; adopt it only if it beats the s40 pair by >= +0.01 AND the 95% CI lower bound is > 0; otherwise drop all",
+  "after": "no test-fold evaluation in this step; the user decides afterwards"
+}

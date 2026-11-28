@@ -1,0 +1,6 @@
+backbone,params_M,size_MB_fp32,cpu_ms_median
+mobilenetv2,2.22,8.5,16.2
+efficientnet_b0,4.01,15.3,20.0
+convnext_tiny,27.82,106.1,42.6
+swin_tiny,27.52,105.0,68.1
+vit_base,85.8,327.3,128.0

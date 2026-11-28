@@ -1,0 +1,13 @@
+{
+  "final_vs_cnn_only_bootstrap": {
+    "delta_macro_f1": -0.0022436432707727107,
+    "ci95_low": -0.017823866853789474,
+    "ci95_high": 0.01371025440254081,
+    "p_le_0": 0.593
+  },
+  "final_vs_cnn_only_mcnemar_seed42": {
+    "a_only_correct": 137,
+    "b_only_correct": 148,
+    "p_value": 0.5536169919657804
+  }
+}

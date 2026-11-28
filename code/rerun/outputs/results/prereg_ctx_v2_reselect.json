@@ -1,0 +1,21 @@
+{
+  "written": "2026-11-03, before any split-v2 CV run of the context candidates",
+  "split": "v2 CV, folds 1-4 (fold_v2 0 = test, never loaded)",
+  "seeds": "common.SEEDS (5), probabilities averaged over seeds per fold (s15_ensemble.score)",
+  "candidates": [
+    "v2_ctx_set",
+    "v2_ctx_set_full",
+    "v2_ctx_set_b",
+    "v2_ctx_set_cnx",
+    "v2_ctx_set_s_cnx",
+    "v2_ctx_set_s_l3",
+    "v2_ctx_set_s_sog"
+  ],
+  "rule": "rank candidates by out-of-fold macro-F1; ensemble = top-k by that rank (probabilities averaged), k = 1..7 chosen by out-of-fold macro-F1; ties -> smaller k",
+  "decision": {
+    "same members as s22 (v2_ctx_set_cnx, v2_ctx_set_s_l3, v2_ctx_set_s_sog)": "s22 test scores stand as the final result; no new test use",
+    "different members": "train the new ensemble on folds 1-4 (5 seeds) and evaluate it once on the test fold, reported as post-hoc next to the pre-registered s22 score"
+  },
+  "metrics": "accuracy, macro-F1, weighted F1, macro recall, per-class F1 and recall; seed SD; 5-seed ensemble; photo-bootstrap 95% CI; external v2 main subset (fine / coarse / agreed)",
+  "descriptive_only": "v1 hand-picked combos and the exhaustive best subset are reported but never used to choose"
+}

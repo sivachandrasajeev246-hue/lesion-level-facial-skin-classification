@@ -1,0 +1,68 @@
+{
+  "Context arm: set transformer ensemble (DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer) vs Paper model, frozen (Table 8 Full)": {
+    "delta_macro_f1": 0.10507948277816115,
+    "ci95_low": 0.07115519753489477,
+    "ci95_high": 0.13692802777671567,
+    "p_le_0": 0.0,
+    "mcnemar_seed42": {
+      "a_only_correct": 79,
+      "b_only_correct": 411,
+      "p_value": 1.487631687195784e-50
+    }
+  },
+  "Context arm: set transformer ensemble (DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer) vs Paper model + T1-T5 (s06)": {
+    "delta_macro_f1": 0.03574873753810861,
+    "ci95_low": -0.016394988569770005,
+    "ci95_high": 0.08955403799504266,
+    "p_le_0": 0.0845,
+    "mcnemar_seed42": {
+      "a_only_correct": 140,
+      "b_only_correct": 399,
+      "p_value": 1.0863992839067739e-28
+    }
+  },
+  "Crop-only arm: frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP ensemble vs Paper model, frozen (Table 8 Full)": {
+    "delta_macro_f1": 0.09267430357621795,
+    "ci95_low": 0.06007437560644923,
+    "ci95_high": 0.12121129848340166,
+    "p_le_0": 0.0,
+    "mcnemar_seed42": {
+      "a_only_correct": 165,
+      "b_only_correct": 380,
+      "p_value": 4.8748179479670285e-20
+    }
+  },
+  "Crop-only arm: frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP ensemble vs Paper model + T1-T5 (s06)": {
+    "delta_macro_f1": 0.023343558336165415,
+    "ci95_low": -0.01940091307598155,
+    "ci95_high": 0.06869010101831541,
+    "p_le_0": 0.1385,
+    "mcnemar_seed42": {
+      "a_only_correct": 207,
+      "b_only_correct": 349,
+      "p_value": 2.2350509284050997e-09
+    }
+  },
+  "Improved paper model: MobileNetV2 fine-tune, dual crop + core features + LA loss + group weights vs Paper model, frozen (Table 8 Full)": {
+    "delta_macro_f1": 0.08925731849341305,
+    "ci95_low": 0.05061554460139953,
+    "ci95_high": 0.11957131919814841,
+    "p_le_0": 0.0,
+    "mcnemar_seed42": {
+      "a_only_correct": 149,
+      "b_only_correct": 379,
+      "p_value": 2.148193518551591e-23
+    }
+  },
+  "Improved paper model: MobileNetV2 fine-tune, dual crop + core features + LA loss + group weights vs Paper model + T1-T5 (s06)": {
+    "delta_macro_f1": 0.019926573253360513,
+    "ci95_low": -0.013420259341055918,
+    "ci95_high": 0.05041404011429687,
+    "p_le_0": 0.127,
+    "mcnemar_seed42": {
+      "a_only_correct": 184,
+      "b_only_correct": 341,
+      "p_value": 9.869140191569855e-12
+    }
+  }
+}

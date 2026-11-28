@@ -1,0 +1,96 @@
+{
+  "0": {
+    "ranking": {
+      "v2_ctx_set": 0.7406,
+      "v2_ctx_set_full": 0.6824,
+      "v2_ctx_set_b": 0.7529,
+      "v2_ctx_set_cnx": 0.7363,
+      "v2_ctx_set_s_cnx": 0.7454,
+      "v2_ctx_set_s_l3": 0.755,
+      "v2_ctx_set_s_sog": 0.7594
+    },
+    "chosen_k": 3,
+    "chosen": [
+      "v2_ctx_set_b",
+      "v2_ctx_set_s_l3",
+      "v2_ctx_set_s_sog"
+    ],
+    "chosen_oof_mF1": 0.7679
+  },
+  "1": {
+    "ranking": {
+      "v2_ctx_set": 0.7716,
+      "v2_ctx_set_full": 0.7109,
+      "v2_ctx_set_b": 0.7736,
+      "v2_ctx_set_cnx": 0.7602,
+      "v2_ctx_set_s_cnx": 0.7719,
+      "v2_ctx_set_s_l3": 0.768,
+      "v2_ctx_set_s_sog": 0.7743
+    },
+    "chosen_k": 7,
+    "chosen": [
+      "v2_ctx_set",
+      "v2_ctx_set_b",
+      "v2_ctx_set_cnx",
+      "v2_ctx_set_full",
+      "v2_ctx_set_s_cnx",
+      "v2_ctx_set_s_l3",
+      "v2_ctx_set_s_sog"
+    ],
+    "chosen_oof_mF1": 0.7947
+  },
+  "2": {
+    "ranking": {
+      "v2_ctx_set": 0.7518,
+      "v2_ctx_set_full": 0.6869,
+      "v2_ctx_set_b": 0.7659,
+      "v2_ctx_set_cnx": 0.7557,
+      "v2_ctx_set_s_cnx": 0.7581,
+      "v2_ctx_set_s_l3": 0.7562,
+      "v2_ctx_set_s_sog": 0.7585
+    },
+    "chosen_k": 5,
+    "chosen": [
+      "v2_ctx_set_b",
+      "v2_ctx_set_cnx",
+      "v2_ctx_set_s_cnx",
+      "v2_ctx_set_s_l3",
+      "v2_ctx_set_s_sog"
+    ],
+    "chosen_oof_mF1": 0.777
+  },
+  "3": {
+    "ranking": {
+      "v2_ctx_set": 0.7475,
+      "v2_ctx_set_full": 0.6947,
+      "v2_ctx_set_b": 0.7664,
+      "v2_ctx_set_cnx": 0.7547,
+      "v2_ctx_set_s_cnx": 0.7525,
+      "v2_ctx_set_s_l3": 0.7475,
+      "v2_ctx_set_s_sog": 0.7486
+    },
+    "chosen_k": 2,
+    "chosen": [
+      "v2_ctx_set_b",
+      "v2_ctx_set_cnx"
+    ],
+    "chosen_oof_mF1": 0.7738
+  },
+  "4": {
+    "ranking": {
+      "v2_ctx_set": 0.7222,
+      "v2_ctx_set_full": 0.6772,
+      "v2_ctx_set_b": 0.7403,
+      "v2_ctx_set_cnx": 0.7288,
+      "v2_ctx_set_s_cnx": 0.7241,
+      "v2_ctx_set_s_l3": 0.7139,
+      "v2_ctx_set_s_sog": 0.7195
+    },
+    "chosen_k": 2,
+    "chosen": [
+      "v2_ctx_set_b",
+      "v2_ctx_set_cnx"
+    ],
+    "chosen_oof_mF1": 0.7435
+  }
+}

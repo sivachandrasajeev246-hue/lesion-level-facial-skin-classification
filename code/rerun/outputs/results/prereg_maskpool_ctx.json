@@ -1,0 +1,13 @@
+{
+  "written": "2026-11-04, before any CV run with mask-pooled embeddings in the context model",
+  "question": "do SAM-mask-pooled embeddings improve the s40 re-selected context ensemble (DINOv2-B + DINOv2-S/SoG)?",
+  "variants": {
+    "mpadd": "global + mask-pooled embeddings of both crops",
+    "mprep": "mask-pooled embeddings only"
+  },
+  "change": "only the embedding inputs; set transformer, tabular features, seeds and training settings unchanged",
+  "data": "split v2 CV folds 1-4, 5 seeds; fold_v2 0 (test) is never scored in this step",
+  "metric": "pooled out-of-fold macro-F1 of the 2-member ensemble (s15_ensemble.score); photo-bootstrap 95% CI of the difference to the global-embedding pair (s04.cluster_bootstrap, 2000 resamples)",
+  "rule": "take the variant with the higher out-of-fold macro-F1; adopt it only if its gain over the global pair is >= +0.01 AND the 95% CI lower bound is > 0; otherwise drop both",
+  "after": "no test-fold evaluation in this step; the user decides afterwards"
+}

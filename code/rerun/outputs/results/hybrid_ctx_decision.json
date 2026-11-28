@@ -1,0 +1,16 @@
+{
+  "A hybrid ensemble - s40 pair": {
+    "delta_macro_f1": 0.006626757528986449,
+    "ci95_low": -9.485067297390065e-05,
+    "ci95_high": 0.01452951776667924,
+    "p_le_0": 0.027
+  },
+  "B hybrid features - s40 pair": {
+    "delta_macro_f1": 0.002615439412081866,
+    "ci95_low": -0.012218476261962699,
+    "ci95_high": 0.018321639456732867,
+    "p_le_0": 0.362
+  },
+  "best_variant": "A hybrid ensemble",
+  "adopt": false
+}

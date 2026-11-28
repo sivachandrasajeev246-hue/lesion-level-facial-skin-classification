@@ -1,0 +1,21 @@
+set,model,subset,n_rois,agree_classes,coarse_acc,coarse_mF1,coarse_ci95_low,coarse_ci95_high,agree_mF1,agree_ci95_low,agree_ci95_high,ens_coarse_acc,ens_coarse_mF1,ens_agree_mF1
+v1,"Paper model, frozen (Full)",main,390,blackhead+freckle+skinredness,0.9662,0.9371,0.8993,0.9697,0.7183,0.6019,0.8061,,,
+v1,"Paper model, frozen (Full)",acne04,633,blackhead,1.0,1.0,1.0,1.0,0.6012,0.5317,0.6666,,,
+v1,"Paper model, frozen (Full)",all,1023,blackhead+freckle+skinredness,0.9871,0.9408,0.9053,0.9718,0.7869,0.7429,0.8277,,,
+v1,"Paper model, frozen (Full)",main+whiteheads,566,blackhead+freckle+skinredness,0.9767,0.9391,0.9026,0.971,0.7142,0.6035,0.8044,,,
+v1,"Paper model, frozen CNN-only (A1)",main,390,blackhead+freckle+skinredness,0.9677,0.9411,0.9051,0.9732,0.6956,0.6,0.7722,,,
+v1,"Paper model, frozen CNN-only (A1)",acne04,633,blackhead,1.0,1.0,1.0,1.0,0.4584,0.3797,0.532,,,
+v1,"Paper model, frozen CNN-only (A1)",all,1023,blackhead+freckle+skinredness,0.9877,0.9448,0.9106,0.9743,0.747,0.7035,0.784,,,
+v1,"Paper model, frozen CNN-only (A1)",main+whiteheads,566,blackhead+freckle+skinredness,0.9777,0.9431,0.9089,0.9736,0.6862,0.6001,0.7647,,,
+v1,"Context arm: set transformer ensemble (DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",main,390,blackhead+freckle+skinredness,0.9831,0.972,0.9468,0.9908,0.7895,0.6442,0.8946,0.9923,0.9894,0.8038
+v1,"Context arm: set transformer ensemble (DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",acne04,633,blackhead,1.0,1.0,1.0,1.0,0.6974,0.6324,0.7522,1.0,1.0,0.7416
+v1,"Context arm: set transformer ensemble (DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",all,1023,blackhead+freckle+skinredness,0.9935,0.9741,0.9509,0.9909,0.8534,0.8162,0.8872,0.9971,0.9906,0.8806
+v1,"Context arm: set transformer ensemble (DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",main+whiteheads,566,blackhead+freckle+skinredness,0.9866,0.97,0.9465,0.9896,0.7737,0.6422,0.8761,0.9912,0.9837,0.7941
+v1,Crop-only arm: frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP ensemble,main,390,blackhead+freckle+skinredness,0.9774,0.9591,0.9298,0.9816,0.8067,0.6906,0.89,0.9872,0.9786,0.8245
+v1,Crop-only arm: frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP ensemble,acne04,633,blackhead,0.9991,0.9995,0.9989,1.0,0.7194,0.6569,0.7755,1.0,1.0,0.7329
+v1,Crop-only arm: frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP ensemble,all,1023,blackhead+freckle+skinredness,0.9908,0.9593,0.9322,0.9799,0.8508,0.8128,0.8842,0.9951,0.9802,0.8744
+v1,Crop-only arm: frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP ensemble,main+whiteheads,566,blackhead+freckle+skinredness,0.9841,0.9598,0.934,0.9808,0.7836,0.6767,0.8689,0.9912,0.9795,0.8038
+v1,"Improved paper model: MobileNetV2 fine-tune, dual crop + core features + LA loss + group weights",main,390,blackhead+freckle+skinredness,0.9841,0.9739,0.9528,0.9902,0.8098,0.7157,0.8779,0.9872,0.9827,0.814
+v1,"Improved paper model: MobileNetV2 fine-tune, dual crop + core features + LA loss + group weights",acne04,633,blackhead,1.0,1.0,1.0,1.0,0.7451,0.6876,0.7971,1.0,1.0,0.7892
+v1,"Improved paper model: MobileNetV2 fine-tune, dual crop + core features + LA loss + group weights",all,1023,blackhead+freckle+skinredness,0.9939,0.9759,0.9565,0.9902,0.872,0.8434,0.8968,0.9951,0.9846,0.8913
+v1,"Improved paper model: MobileNetV2 fine-tune, dual crop + core features + LA loss + group weights",main+whiteheads,566,blackhead+freckle+skinredness,0.9887,0.9744,0.9554,0.9893,0.8056,0.7113,0.8727,0.9912,0.9837,0.8109

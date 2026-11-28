@@ -1,0 +1,37 @@
+{
+  "prereg_sha256": "f7d32e06353a204344e09741d9d90f3f38ef8c93e0ad5956c6ba181325c1a633",
+  "detector": "code\\rerun\\outputs\\detector\\run\\weights\\best.pt",
+  "detector_imgsz": 640,
+  "confidence": 0.1,
+  "images": 482,
+  "hand_lesions": 2814,
+  "detections": 2819,
+  "detection": {
+    "recall_iou50": 0.377,
+    "recall_iou30": 0.5142,
+    "precision_iou50": 0.3764,
+    "recall_iou50_by_size_tercile": [
+      0.1694,
+      0.4193,
+      0.5386
+    ],
+    "size_tercile_edges_px": [
+      23.0,
+      31.0
+    ]
+  },
+  "matched_lesions": {
+    "n": 1061,
+    "detector_boxes": {
+      "accuracy": 0.8671,
+      "macro_f1": 0.662,
+      "weighted_f1": 0.857
+    },
+    "hand_boxes_same_lesions": {
+      "accuracy": 0.8765,
+      "macro_f1": 0.7001,
+      "weighted_f1": 0.8743
+    }
+  },
+  "end_to_end_accuracy_missed_counted_wrong": 0.3269
+}

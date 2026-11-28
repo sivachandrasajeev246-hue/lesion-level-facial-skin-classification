@@ -1,0 +1,21 @@
+{
+  "written": "2026-10-28, before any final-mode training or test-fold evaluation; chosen on grouped CV folds 1-4 only (screen_phase2.csv, screen_ensembles.csv)",
+  "seeds": "common.SEEDS (5)",
+  "models": {
+    "Context arm: set transformer ensemble (DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)": {
+      "arm": "context",
+      "cv_oof_mF1": 0.7609,
+      "members": ["ctx:ctx_set_s_sog", "ctx:ctx_set_cnx", "ctx:ctx_set_s_l3"]
+    },
+    "Crop-only arm: frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP ensemble": {
+      "arm": "crop-only",
+      "cv_oof_mF1": 0.7151,
+      "members": ["ctx:ctx_noctx", "ctx:ctx_noctx_s_cnx"]
+    },
+    "Improved paper model: MobileNetV2 fine-tune, dual crop + core features + LA loss + group weights": {
+      "arm": "crop-only (paper backbone)",
+      "cv_oof_mF1": 0.6938,
+      "members": ["ft:p2b_mnv2_dual"]
+    }
+  }
+}

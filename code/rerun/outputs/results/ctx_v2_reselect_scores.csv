@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,weighted_f1,macro_recall,f1_acne,f1_blackhead,f1_darkspot,f1_freckle,f1_nodules,f1_skinredness,recall_acne,recall_blackhead,recall_darkspot,recall_freckle,recall_nodules,recall_skinredness,accuracy_sd,macro_f1_sd,weighted_f1_sd,accuracy_ci95,macro_f1_ci95
+"Context ensemble, v2-CV re-selected (mean of 5 seeds)",0.8429,0.7532,0.8339,0.7471,0.9402,0.5534,0.3522,0.9841,0.7558,0.9335,0.9643,0.4876,0.3218,0.9957,0.7576,0.9556,0.0112,0.0211,0.0137,"[0.7807, 0.8944]","[0.6942, 0.7887]"
+"Context ensemble, v2-CV re-selected [5-seed ensemble]",0.8539,0.7677,0.844,0.7529,0.9435,0.5938,0.3507,0.9865,0.7803,0.9512,0.9687,0.4967,0.2909,0.9946,0.8034,0.963,,,,"[0.7904, 0.9048]","[0.7025, 0.8097]"
+"Context ensemble, s22 pre-registered (mean of 5 seeds)",0.8559,0.7892,0.8515,0.7821,0.946,0.6378,0.4264,0.9968,0.7663,0.9619,0.9677,0.5556,0.4236,0.9989,0.7491,0.9975,0.0123,0.0237,0.0143,"[0.7978, 0.9033]","[0.7309, 0.8213]"
+"Context ensemble, s22 pre-registered [5-seed ensemble]",0.8653,0.8089,0.8612,0.7924,0.9444,0.6923,0.4313,0.9973,0.794,0.9939,0.9681,0.5882,0.4136,1.0,0.7847,1.0,,,,"[0.8097, 0.9102]","[0.7553, 0.8431]"

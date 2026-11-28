@@ -1,0 +1,8 @@
+{
+  "written": "2026-11-04, before any run of the end-to-end context model",
+  "model": "improved MobileNetV2 encoder (dual crop, gwo+geom+shape+contrast+photoctx features, proj fusion, freeze 24%) + 2-layer set transformer (d 128, 4 heads), trained end-to-end; flips only, no colour jitter; LA loss + group weights; backbone lr 1e-4, other modules 5e-4; 15 epochs, patience 5; flip TTA",
+  "data": "split v2 CV folds 1-4; fold_v2 0 (test) is never scored in this step",
+  "step 1": "seed 42, pooled out-of-fold macro-F1 vs the same-seed MobileNetV2 recipe without colour aug (c0_v2_base) and with it (c2_caug); photo-bootstrap 95% CI of the difference",
+  "rule": "promising only if the gain vs c0_v2_base is >= +0.01 AND its CI lower bound is > 0; then run 4 more seeds on CV; otherwise stop",
+  "after": "no test-fold evaluation in this step; the user decides afterwards"
+}

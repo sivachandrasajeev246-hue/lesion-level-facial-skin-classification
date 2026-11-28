@@ -1,0 +1,40 @@
+{
+  "dataset": "facial_skin_ycphacks",
+  "note": "Facial Skin source class -> our class. Checked visually against our crops (Oct 2026). Boxes of unmapped classes are ignored (not used as ROIs).",
+  "map": {
+    "papules": "acne",
+    "pustules": "acne",
+    "blackheads": "blackhead",
+    "blackhead": "blackhead",
+    "dark spot": "darkspot",
+    "darkspot": "darkspot",
+    "freckle": "freckle",
+    "nodules": "nodules",
+    "skinredness": "skinredness"
+  },
+  "sensitivity_only": {
+    "whiteheads": "acne",
+    "whitehead": "acne"
+  },
+  "excluded": {
+    "3": "unknown class; brown pigment patches (melasma-like), not our darkspot",
+    "acne scar": "red post-acne marks; overlaps acne / nodules / darkspot",
+    "melasma": "not one of our classes",
+    "wrinkle": "not one of our classes",
+    "Dark Circle": "not one of our classes",
+    "Dark circle": "not one of our classes",
+    "Eyebag": "not one of our classes",
+    "vascular": "not one of our classes"
+  },
+  "caveats": {
+    "skinredness": "external boxes are cheek patches (median 224 px at 640); ours cover the whole face (488 px)",
+    "darkspot": "only 18 boxes (5 outside the ACNE04 subset): report, but do not interpret per-class F1"
+  },
+  "subsets": {
+    "main": "photos with acne04_source == False (independent sources)",
+    "acne04": "photos with acne04_source == True (ACNE04 clinical photos; possibly the same patients as our training data) - secondary result only"
+  },
+  "dropped_datasets": {
+    "skinrednes3": "every image is a 2x2 mosaic of 4 photos with cutout squares; moved to external/excluded/skinrednes3_mosaic"
+  }
+}

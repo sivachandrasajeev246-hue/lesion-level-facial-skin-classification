@@ -1,0 +1,54 @@
+{
+  "note": "post-hoc, not pre-registered; s22 test predictions, 5 seeds; delta = first - second",
+  "Context ensemble vs Improved MobileNetV2 (main)": {
+    "delta_macro_f1": 0.03041733201355683,
+    "ci95_low": -0.0035875656680689817,
+    "ci95_high": 0.06623058860693869,
+    "p_le_0": 0.043,
+    "mcnemar_seed42": {
+      "a_only_correct": 117,
+      "b_only_correct": 261,
+      "p_value": 1.9074660592767204e-13
+    }
+  },
+  "Context ensemble vs Crop-only ensemble": {
+    "delta_macro_f1": 0.038476591347478786,
+    "ci95_low": 0.014341608095242049,
+    "ci95_high": 0.06863564344548527,
+    "p_le_0": 0.0005,
+    "mcnemar_seed42": {
+      "a_only_correct": 95,
+      "b_only_correct": 189,
+      "p_value": 3.418379580411974e-08
+    }
+  },
+  "Context ensemble vs Ablation: improved MobileNetV2 without handcrafted features": {
+    "delta_macro_f1": 0.0170659136164276,
+    "ci95_low": -0.016840326407428968,
+    "ci95_high": 0.053810467635368134,
+    "p_le_0": 0.167,
+    "mcnemar_seed42": {
+      "a_only_correct": 111,
+      "b_only_correct": 209,
+      "p_value": 5.878277758314174e-08
+    }
+  },
+  "external main subset: Context ensemble vs Improved MobileNetV2 (main)": {
+    "delta_macro_f1": -0.010295632628556728,
+    "ci95_low": -0.06368169695467919,
+    "ci95_high": 0.10211843217315067,
+    "p_le_0": 0.681
+  },
+  "external main subset: Context ensemble vs Crop-only ensemble": {
+    "delta_macro_f1": -0.014913666560682715,
+    "ci95_low": -0.0475175225520325,
+    "ci95_high": 0.07432952201159906,
+    "p_le_0": 0.8385
+  },
+  "external main subset: Context ensemble vs Ablation: improved MobileNetV2 without handcrafted features": {
+    "delta_macro_f1": -0.018487431490826232,
+    "ci95_low": -0.07146183316442369,
+    "ci95_high": 0.09480968450601565,
+    "p_le_0": 0.789
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "written": "2026-11-04, before any GWO-PSO, training run or score of this step",
+  "design": "5-fold rotation on split v2 (duplicate clusters kept within one fold); turn t: outer test = fold_v2 t, development = the other four folds; each lesion is scored exactly once (per seed)",
+  "per_turn_on_development_folds_only": [
+    "GWO-PSO feature selection (s03 hybrid_bal_wf1, same settings)",
+    "Improved MobileNetV2 main model (s22 recipe v2_mnv2_dual) and its no-handcrafted ablation (v2_mnv2_dual_nohc), 5 seeds, early stopping on a grouped 10% of the development folds",
+    "context ensemble: s40 rule on inner 4-fold CV (rank the 7 candidates by out-of-fold macro-F1, ensemble = top-k, k = 1..7 by out-of-fold macro-F1, ties -> smaller k), chosen members retrained on all four folds",
+    "crop-only ensemble (s22 members, fixed)"
+  ],
+  "models_reported": [
+    "Improved MobileNetV2 (main)",
+    "Ablation: without handcrafted features",
+    "Context ensemble (nested selection)",
+    "Crop-only ensemble"
+  ],
+  "metrics": "pooled over the 5 outer test folds: accuracy, macro-F1, weighted F1, macro recall, per-class F1 and recall; mean and SD over seeds; 5-seed ensemble; photo-bootstrap 95% CI; per-turn table",
+  "comparisons": [
+    "main vs ablation_nohc (handcrafted-feature effect)",
+    "context vs main",
+    "context vs crop-only"
+  ],
+  "main_model": "Improved MobileNetV2, unchanged whatever the rotation scores",
+  "disclosures": [
+    "recipes and candidate lists were designed on these data (folds 1-4 CV, earlier v1 CV) before this step",
+    "fold_v2 0 was already the test fold of s22 / s34 / s40; here it is one of five outer folds",
+    "feature imputation in s10 used medians over all rows (label-free)",
+    "frozen backbones are ImageNet / DINOv2 pre-trained (no labels of this dataset)"
+  ],
+  "scored_once": "evaluate refuses to run twice"
+}

@@ -1,0 +1,37 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# data (download from the original sources, see README)
+MicronutrientDeficiencyData-1/
+Facial Skin.v2i.yolov5pytorch/
+external/raw/
+external/data/
+external/outputs/
+flagged_photos/
+*.jpg
+*.jpeg
+*.png
+*.zip
+
+# large generated files
+code/rerun/Checkpoints/*
+!code/rerun/Checkpoints/README.md
+code/rerun/outputs/embeddings/
+code/rerun/outputs/cache/
+code/rerun/outputs/detector/
+code/rerun/outputs/diagnose/
+code/rerun/outputs/*.pkl
+code/rerun/outputs/*.npz
+code/rerun/outputs/results/*.npz
+code/rerun/outputs/features*.csv
+code/rerun/outputs/logs_*.txt
+app/cache/
+Doc/
+*.pt
+*.pth
+*.safetensors
+
+# logs
+*.log

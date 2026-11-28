@@ -1,0 +1,20 @@
+ensemble,role,seeds,oof_acc,oof_mF1,oof_mF1_biastuned,oof_acc_biastuned,f1_acne,f1_blackhead,f1_darkspot,f1_freckle,f1_nodules,f1_skinredness
+v2_ctx_set,candidate,5,0.8129,0.7514,0.7413,0.8079,0.912,0.375,0.64,0.993,0.634,0.955
+v2_ctx_set_full,candidate,5,0.7674,0.6781,0.7006,0.7786,0.882,0.316,0.552,0.951,0.604,0.764
+v2_ctx_set_b,candidate,5,0.8169,0.7562,0.7561,0.8136,0.918,0.416,0.636,0.989,0.63,0.949
+v2_ctx_set_cnx,candidate,5,0.8062,0.7337,0.7297,0.7927,0.912,0.341,0.615,0.984,0.608,0.941
+v2_ctx_set_s_cnx,candidate,5,0.8126,0.7471,0.73,0.7995,0.912,0.396,0.633,0.979,0.64,0.921
+v2_ctx_set_s_l3,candidate,5,0.814,0.7529,0.7457,0.8136,0.913,0.388,0.637,0.989,0.642,0.948
+v2_ctx_set_s_sog,candidate,5,0.8171,0.7565,0.7485,0.8158,0.914,0.394,0.645,0.991,0.645,0.951
+v2_ctx_noctx,crop-only member,5,0.7588,0.704,0.6961,0.757,0.869,0.352,0.534,0.976,0.558,0.935
+v2_ctx_noctx_s_cnx,crop-only member,5,0.7584,0.698,0.6808,0.7477,0.867,0.327,0.523,0.979,0.568,0.923
+top-1: v2_ctx_set_s_sog,rule,5,0.8171,0.7565,0.7485,0.8158,0.914,0.394,0.645,0.991,0.645,0.951
+top-2: v2_ctx_set_s_sog + v2_ctx_set_b,rule,5,0.8292,0.7703,0.7627,0.8223,0.923,0.417,0.674,0.992,0.661,0.955
+top-3: v2_ctx_set_s_sog + v2_ctx_set_b + v2_ctx_set_s_l3,rule,5,0.8257,0.7663,0.7594,0.8226,0.92,0.415,0.66,0.991,0.658,0.953
+top-4: v2_ctx_set_s_sog + v2_ctx_set_b + v2_ctx_set_s_l3 + v2_ctx_set,rule,5,0.8241,0.7632,0.756,0.8201,0.92,0.405,0.655,0.991,0.654,0.953
+top-5: v2_ctx_set_s_sog + v2_ctx_set_b + v2_ctx_set_s_l3 + v2_ctx_set + v2_ctx_set_s_cnx,rule,5,0.8262,0.7672,0.763,0.8256,0.919,0.413,0.667,0.991,0.659,0.953
+top-6: v2_ctx_set_s_sog + v2_ctx_set_b + v2_ctx_set_s_l3 + v2_ctx_set + v2_ctx_set_s_cnx + v2_ctx_set_cnx,rule,5,0.8266,0.7666,0.7569,0.8241,0.92,0.412,0.671,0.989,0.66,0.948
+top-7: v2_ctx_set_s_sog + v2_ctx_set_b + v2_ctx_set_s_l3 + v2_ctx_set + v2_ctx_set_s_cnx + v2_ctx_set_cnx + v2_ctx_set_full,rule,5,0.8277,0.7651,0.7585,0.8268,0.921,0.401,0.674,0.986,0.663,0.945
+s22 pre-registered context ensemble,reference,5,0.8234,0.7613,0.7559,0.8201,0.918,0.402,0.659,0.986,0.656,0.946
+crop-only ensemble (s22),reference,5,0.7669,0.7081,0.6978,0.7608,0.872,0.34,0.548,0.98,0.576,0.932
+exhaustive best subset: v2_ctx_set_b + v2_ctx_set_s_sog,descriptive only,5,0.8292,0.7703,0.7627,0.8223,0.923,0.417,0.674,0.992,0.661,0.955

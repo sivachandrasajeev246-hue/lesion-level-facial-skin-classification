@@ -1,0 +1,25 @@
+set,model,subset,n_rois,n_photos,acc,mF1,mF1_sd,ci95_low,ci95_high,f1_acne,f1_blackhead,f1_darkspot,f1_freckle,f1_nodules,f1_skinredness,n_acne,n_blackhead,n_darkspot,n_freckle,n_nodules,n_skinredness,ens_acc,ens_mF1
+v2,"Paper model, frozen (Full)",main,390,97,0.6574,0.4917,0.0106,0.4315,0.5373,0.7176,0.3315,0.0,0.9409,0.0622,0.898,176,77,5,40,34,58,,
+v2,"Paper model, frozen (Full)",acne04,633,161,0.4919,0.3633,0.0259,0.3233,0.4026,0.6025,0.6081,0.0961,,0.1464,,341,172,13,0,107,0,,
+v2,"Paper model, frozen (Full)",all,1023,258,0.555,0.5376,0.0147,0.5082,0.5652,0.6469,0.5382,0.0703,0.9409,0.131,0.898,517,249,18,40,141,58,,
+v2,"Paper model, frozen (Full)",main+whiteheads,566,100,0.6007,0.4788,0.0099,0.422,0.5243,0.6896,0.318,0.0,0.9409,0.0263,0.898,352,77,5,40,34,58,,
+v2,"Paper model, frozen CNN-only (A1)",main,390,97,0.6462,0.4681,0.0065,0.4198,0.506,0.7209,0.216,0.0,0.9394,0.0328,0.8995,176,77,5,40,34,58,,
+v2,"Paper model, frozen CNN-only (A1)",acne04,633,161,0.431,0.2887,0.0178,0.2576,0.3175,0.567,0.4416,0.0,,0.1463,,341,172,13,0,107,0,,
+v2,"Paper model, frozen CNN-only (A1)",all,1023,258,0.513,0.4955,0.0092,0.4703,0.5195,0.6261,0.3801,0.0,0.9394,0.1277,0.8995,517,249,18,40,141,58,,
+v2,"Paper model, frozen CNN-only (A1)",main+whiteheads,566,100,0.5777,0.4541,0.0076,0.4075,0.494,0.6753,0.197,0.0,0.9394,0.0131,0.8995,352,77,5,40,34,58,,
+v2,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",main,390,97,0.6646,0.5358,0.0351,0.4876,0.5708,0.7135,0.5189,0.0364,0.9927,0.009,0.9444,176,77,5,40,34,58,0.6744,0.5276
+v2,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",acne04,633,161,0.4417,0.3505,0.0159,0.3194,0.3823,0.4837,0.742,0.0306,,0.1457,,341,172,13,0,107,0,0.4629,0.3734
+v2,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",all,1023,258,0.5267,0.5584,0.0034,0.5356,0.5788,0.5792,0.6866,0.0304,0.9927,0.1171,0.9444,517,249,18,40,141,58,0.5435,0.5716
+v2,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",main+whiteheads,566,100,0.5671,0.5174,0.0316,0.4731,0.5525,0.6386,0.4939,0.0308,0.9927,0.0038,0.9444,352,77,5,40,34,58,0.576,0.5112
+v2,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",main,390,97,0.6749,0.5255,0.0138,0.46,0.5741,0.6974,0.5017,0.0,0.9975,0.0067,0.9497,176,77,5,40,34,58,0.6897,0.5223
+v2,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",acne04,633,161,0.3927,0.3215,0.0115,0.2826,0.3567,0.385,0.7199,0.0,,0.181,,341,172,13,0,107,0,0.406,0.3321
+v2,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",all,1023,258,0.5003,0.5487,0.0053,0.524,0.5706,0.5271,0.666,0.0,0.9975,0.155,0.9463,517,249,18,40,141,58,0.5142,0.5581
+v2,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",main+whiteheads,566,100,0.6067,0.5163,0.0167,0.449,0.5676,0.6669,0.4655,0.0,0.9975,0.0214,0.9463,352,77,5,40,34,58,0.6449,0.5195
+v2,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),main,390,97,0.7221,0.5404,0.004,0.4776,0.5866,0.7634,0.5281,0.0,0.995,0.0,0.956,176,77,5,40,34,58,0.7308,0.5452
+v2,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),acne04,633,161,0.448,0.3492,0.0094,0.3222,0.3754,0.5205,0.7216,0.0197,,0.1349,,341,172,13,0,107,0,0.4392,0.3496
+v2,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),all,1023,258,0.5525,0.5632,0.0078,0.5415,0.5827,0.6239,0.6719,0.0182,0.995,0.1144,0.956,517,249,18,40,141,58,0.5503,0.568
+v2,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),main+whiteheads,566,100,0.6297,0.5227,0.0092,0.4599,0.5713,0.7,0.4904,0.0,0.995,0.0,0.9511,352,77,5,40,34,58,0.6396,0.5304
+v2,Ablation: improved MobileNetV2 without handcrafted features,main,390,97,0.6672,0.544,0.0119,0.4946,0.578,0.708,0.5641,0.04,0.9975,0.0088,0.9455,176,77,5,40,34,58,0.6769,0.5372
+v2,Ablation: improved MobileNetV2 without handcrafted features,acne04,633,161,0.4521,0.3557,0.0079,0.3239,0.3857,0.493,0.7578,0.0181,,0.154,,341,172,13,0,107,0,0.4518,0.3633
+v2,Ablation: improved MobileNetV2 without handcrafted features,all,1023,258,0.5341,0.5631,0.004,0.5404,0.5833,0.5809,0.7092,0.0216,0.9975,0.124,0.9455,517,249,18,40,141,58,0.5376,0.5674
+v2,Ablation: improved MobileNetV2 without handcrafted features,main+whiteheads,566,100,0.5604,0.5224,0.0179,0.4753,0.558,0.6233,0.5241,0.04,0.9975,0.0037,0.9455,352,77,5,40,34,58,0.5601,0.5154

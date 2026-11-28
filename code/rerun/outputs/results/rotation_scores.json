@@ -1,0 +1,125 @@
+{
+  "members_per_turn": {
+    "0": [
+      "v2_ctx_set_b",
+      "v2_ctx_set_s_l3",
+      "v2_ctx_set_s_sog"
+    ],
+    "1": [
+      "v2_ctx_set",
+      "v2_ctx_set_b",
+      "v2_ctx_set_cnx",
+      "v2_ctx_set_full",
+      "v2_ctx_set_s_cnx",
+      "v2_ctx_set_s_l3",
+      "v2_ctx_set_s_sog"
+    ],
+    "2": [
+      "v2_ctx_set_b",
+      "v2_ctx_set_cnx",
+      "v2_ctx_set_s_cnx",
+      "v2_ctx_set_s_l3",
+      "v2_ctx_set_s_sog"
+    ],
+    "3": [
+      "v2_ctx_set_b",
+      "v2_ctx_set_cnx"
+    ],
+    "4": [
+      "v2_ctx_set_b",
+      "v2_ctx_set_cnx"
+    ]
+  },
+  "gwo_per_turn": {
+    "0": [
+      "R_skew",
+      "G_kurtosis",
+      "a_std",
+      "b_mean",
+      "glcm_contrast_std",
+      "glcm_homogeneity_mean",
+      "glcm_homogeneity_std",
+      "glcm_correlation_mean"
+    ],
+    "1": [
+      "R_skew",
+      "G_kurtosis",
+      "L_std",
+      "a_std",
+      "a_skew",
+      "b_std",
+      "glcm_contrast_std",
+      "glcm_homogeneity_std"
+    ],
+    "2": [
+      "R_mean",
+      "R_std",
+      "R_skew",
+      "B_kurtosis",
+      "L_skew",
+      "a_std",
+      "glcm_contrast_std",
+      "glcm_homogeneity_std",
+      "glcm_energy_mean"
+    ],
+    "3": [
+      "R_skew",
+      "L_mean",
+      "L_kurtosis",
+      "a_std",
+      "b_mean",
+      "glcm_contrast_std",
+      "glcm_homogeneity_std",
+      "glcm_energy_mean",
+      "glcm_energy_std"
+    ],
+    "4": [
+      "R_std",
+      "R_kurtosis",
+      "G_mean",
+      "L_std",
+      "a_std",
+      "a_skew",
+      "b_mean",
+      "b_std",
+      "glcm_contrast_std",
+      "glcm_homogeneity_mean",
+      "glcm_homogeneity_std"
+    ]
+  },
+  "comparisons (delta = first - second)": {
+    "Improved MobileNetV2 (main) vs Ablation: without handcrafted features": {
+      "delta_macro_f1": -0.0072788832248837695,
+      "ci95_low": -0.011249575409227622,
+      "ci95_high": -0.0031705721903945235,
+      "p_le_0": 0.999,
+      "mcnemar_seed42": {
+        "a_only_correct": 460,
+        "b_only_correct": 573,
+        "p_value": 0.0004926526639184709
+      }
+    },
+    "Context ensemble (nested selection) vs Improved MobileNetV2 (main)": {
+      "delta_macro_f1": 0.05199327720459812,
+      "ci95_low": 0.030931495217566992,
+      "ci95_high": 0.0704176346238696,
+      "p_le_0": 0.0,
+      "mcnemar_seed42": {
+        "a_only_correct": 725,
+        "b_only_correct": 1705,
+        "p_value": 9.028503762316677e-88
+      }
+    },
+    "Context ensemble (nested selection) vs Crop-only ensemble": {
+      "delta_macro_f1": 0.04336547508546031,
+      "ci95_low": 0.026633064583977028,
+      "ci95_high": 0.06006946306445128,
+      "p_le_0": 0.0,
+      "mcnemar_seed42": {
+        "a_only_correct": 699,
+        "b_only_correct": 1406,
+        "p_value": 1.9740949093350106e-53
+      }
+    }
+  }
+}

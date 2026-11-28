@@ -1,0 +1,152 @@
+{
+  "case": "b: members changed on v2 CV; one post-hoc test evaluation (pre-registered rule)",
+  "members": [
+    "v2_ctx_set_b",
+    "v2_ctx_set_s_sog"
+  ],
+  "test_mean_of_5_seeds": {
+    "accuracy": 0.8429,
+    "macro_f1": 0.7532,
+    "weighted_f1": 0.8339,
+    "macro_recall": 0.7471,
+    "f1_acne": 0.9402,
+    "f1_blackhead": 0.5534,
+    "f1_darkspot": 0.3522,
+    "f1_freckle": 0.9841,
+    "f1_nodules": 0.7558,
+    "f1_skinredness": 0.9335,
+    "recall_acne": 0.9643,
+    "recall_blackhead": 0.4876,
+    "recall_darkspot": 0.3218,
+    "recall_freckle": 0.9957,
+    "recall_nodules": 0.7576,
+    "recall_skinredness": 0.9556,
+    "accuracy_sd": 0.0112,
+    "macro_f1_sd": 0.0211,
+    "weighted_f1_sd": 0.0137,
+    "accuracy_ci95": [
+      0.7807,
+      0.8944
+    ],
+    "macro_f1_ci95": [
+      0.6942,
+      0.7887
+    ]
+  },
+  "test_5_seed_ensemble": {
+    "accuracy": 0.8539,
+    "macro_f1": 0.7677,
+    "weighted_f1": 0.844,
+    "macro_recall": 0.7529,
+    "f1_acne": 0.9435,
+    "f1_blackhead": 0.5938,
+    "f1_darkspot": 0.3507,
+    "f1_freckle": 0.9865,
+    "f1_nodules": 0.7803,
+    "f1_skinredness": 0.9512,
+    "recall_acne": 0.9687,
+    "recall_blackhead": 0.4967,
+    "recall_darkspot": 0.2909,
+    "recall_freckle": 0.9946,
+    "recall_nodules": 0.8034,
+    "recall_skinredness": 0.963,
+    "accuracy_ci95": [
+      0.7904,
+      0.9048
+    ],
+    "macro_f1_ci95": [
+      0.7025,
+      0.8097
+    ]
+  },
+  "s22_context_ensemble_mean_of_5_seeds": {
+    "accuracy": 0.8559,
+    "macro_f1": 0.7892,
+    "weighted_f1": 0.8515,
+    "macro_recall": 0.7821,
+    "f1_acne": 0.946,
+    "f1_blackhead": 0.6378,
+    "f1_darkspot": 0.4264,
+    "f1_freckle": 0.9968,
+    "f1_nodules": 0.7663,
+    "f1_skinredness": 0.9619,
+    "recall_acne": 0.9677,
+    "recall_blackhead": 0.5556,
+    "recall_darkspot": 0.4236,
+    "recall_freckle": 0.9989,
+    "recall_nodules": 0.7491,
+    "recall_skinredness": 0.9975,
+    "accuracy_sd": 0.0123,
+    "macro_f1_sd": 0.0237,
+    "weighted_f1_sd": 0.0143,
+    "accuracy_ci95": [
+      0.7978,
+      0.9033
+    ],
+    "macro_f1_ci95": [
+      0.7309,
+      0.8213
+    ]
+  },
+  "s22_context_ensemble_5_seed_ensemble": {
+    "accuracy": 0.8653,
+    "macro_f1": 0.8089,
+    "weighted_f1": 0.8612,
+    "macro_recall": 0.7924,
+    "f1_acne": 0.9444,
+    "f1_blackhead": 0.6923,
+    "f1_darkspot": 0.4313,
+    "f1_freckle": 0.9973,
+    "f1_nodules": 0.794,
+    "f1_skinredness": 0.9939,
+    "recall_acne": 0.9681,
+    "recall_blackhead": 0.5882,
+    "recall_darkspot": 0.4136,
+    "recall_freckle": 1.0,
+    "recall_nodules": 0.7847,
+    "recall_skinredness": 1.0,
+    "accuracy_ci95": [
+      0.8097,
+      0.9102
+    ],
+    "macro_f1_ci95": [
+      0.7553,
+      0.8431
+    ]
+  },
+  "comparisons_posthoc (delta = re-selected - other; mcnemar a = other, b = re-selected)": {
+    "re-selected vs s22 context ensemble": {
+      "delta_macro_f1": -0.036009316030870944,
+      "ci95_low": -0.05511998570837435,
+      "ci95_high": -0.018315961587917134,
+      "p_le_0": 1.0,
+      "mcnemar_seed42": {
+        "a_only_correct": 104,
+        "b_only_correct": 36,
+        "p_value": 1.4915423974833008e-08
+      }
+    },
+    "re-selected vs main (improved MobileNetV2)": {
+      "delta_macro_f1": -0.0055919840173141114,
+      "ci95_low": -0.04366836377277683,
+      "ci95_high": 0.0327974782512353,
+      "p_le_0": 0.621,
+      "mcnemar_seed42": {
+        "a_only_correct": 172,
+        "b_only_correct": 248,
+        "p_value": 0.0002525843403026881
+      }
+    },
+    "re-selected vs crop-only ensemble": {
+      "delta_macro_f1": 0.002467275316607842,
+      "ci95_low": -0.018999337173414683,
+      "ci95_high": 0.02895699654994099,
+      "p_le_0": 0.4115,
+      "mcnemar_seed42": {
+        "a_only_correct": 129,
+        "b_only_correct": 155,
+        "p_value": 0.13794770351393684
+      }
+    }
+  }
+}

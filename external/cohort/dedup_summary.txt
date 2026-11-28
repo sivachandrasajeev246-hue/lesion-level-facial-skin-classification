@@ -1,0 +1,39 @@
+SIFT+RANSAC inliers: our known copies median 178 (5th pct 83); hardest different photos median 9 (99.5th pct 406, max 444)
+-> duplicate if >= 50 inliers: catches 99.3% of known copies, 14.3% of hardest different-photo pairs
+
+== facial_skin_ycphacks: classes ['3', 'Dark Circle', 'Dark circle', 'Eyebag', 'acne scar', 'blackhead', 'blackheads', 'dark spot', 'darkspot', 'freckle', 'melasma', 'nodules', 'papules', 'pustules', 'skinredness', 'vascular', 'whitehead', 'whiteheads', 'wrinkle']
+   images 997 = 859 distinct photos | images that copy one of ours 242 (same name 188) | photos removed 223 | kept photos 636 (largest copy cluster 3)
+   boxes per class (all images -> kept photos):
+     wrinkle                1692 ->    908
+     acne scar               677 ->    448
+     whiteheads              632 ->    398
+     papules                 618 ->    381
+     3                       477 ->    438
+     blackheads              400 ->    234
+     nodules                 208 ->    141
+     freckle                 194 ->     40
+     pustules                183 ->    136
+     Dark Circle             143 ->    140
+     skinredness              73 ->     58
+     vascular                 50 ->     44
+     Dark circle              31 ->     27
+     dark spot                27 ->     15
+     blackhead                21 ->     15
+     Eyebag                   10 ->      9
+     darkspot                  4 ->      3
+     whitehead                 4 ->      3
+     melasma                   2 ->      1
+
+== skinrednes3: classes ['Acne', 'Dark_Circle', 'Eye_bags', 'Hyperpigmentation', 'black_head', 'freckles', 'redness', 'wrinkle']
+   images 399 = 65 distinct photos | images that copy one of ours 1 (same name 0) | photos removed 1 | kept photos 64 (largest copy cluster 14)
+   boxes per class (all images -> kept photos):
+     Acne                   1765 ->    284
+     wrinkle                1028 ->    130
+     black_head              610 ->     80
+     Eye_bags                340 ->     53
+     Hyperpigmentation       329 ->     44
+     Dark_Circle             140 ->     21
+     redness                 100 ->     12
+     freckles                  1 ->      0
+
+TOTAL kept duplicate-free external photos: 700 of 1396 images -> external\data

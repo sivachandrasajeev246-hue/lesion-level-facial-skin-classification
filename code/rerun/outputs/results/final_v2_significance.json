@@ -1,0 +1,90 @@
+{
+  "Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug vs Paper model, frozen (Full)": {
+    "delta_macro_f1": 0.10058856789455517,
+    "ci95_low": 0.06120231790424484,
+    "ci95_high": 0.13283858050604905,
+    "p_le_0": 0.0,
+    "mcnemar_seed42": {
+      "a_only_correct": 189,
+      "b_only_correct": 372,
+      "p_value": 1.54141249641949e-14
+    }
+  },
+  "Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug vs Paper model + T1-T5": {
+    "delta_macro_f1": 0.037816108482363255,
+    "ci95_low": 0.00811584954879463,
+    "ci95_high": 0.06530990911874728,
+    "p_le_0": 0.0065,
+    "mcnemar_seed42": {
+      "a_only_correct": 204,
+      "b_only_correct": 330,
+      "p_value": 6.327897344047577e-08
+    }
+  },
+  "Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer) vs Paper model, frozen (Full)": {
+    "delta_macro_f1": 0.131005899908112,
+    "ci95_low": 0.09214804128414379,
+    "ci95_high": 0.16105099544856372,
+    "p_le_0": 0.0,
+    "mcnemar_seed42": {
+      "a_only_correct": 97,
+      "b_only_correct": 424,
+      "p_value": 2.820557204819256e-46
+    }
+  },
+  "Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer) vs Paper model + T1-T5": {
+    "delta_macro_f1": 0.06823344049592009,
+    "ci95_low": 0.02561174881350798,
+    "ci95_high": 0.10914355296620831,
+    "p_le_0": 0.001,
+    "mcnemar_seed42": {
+      "a_only_correct": 140,
+      "b_only_correct": 410,
+      "p_value": 1.862315179569647e-30
+    }
+  },
+  "Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP) vs Paper model, frozen (Full)": {
+    "delta_macro_f1": 0.09252930856063321,
+    "ci95_low": 0.05559098976187826,
+    "ci95_high": 0.11823063026303586,
+    "p_le_0": 0.0,
+    "mcnemar_seed42": {
+      "a_only_correct": 142,
+      "b_only_correct": 375,
+      "p_value": 1.915524309652694e-24
+    }
+  },
+  "Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP) vs Paper model + T1-T5": {
+    "delta_macro_f1": 0.0297568491484413,
+    "ci95_low": -0.011922727922131738,
+    "ci95_high": 0.0690584198330161,
+    "p_le_0": 0.093,
+    "mcnemar_seed42": {
+      "a_only_correct": 182,
+      "b_only_correct": 358,
+      "p_value": 5.043001487257408e-14
+    }
+  },
+  "Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug vs Ablation: improved MobileNetV2 without handcrafted features": {
+    "delta_macro_f1": -0.013351418397129233,
+    "ci95_low": -0.02084322856483535,
+    "ci95_high": -0.0057737617198646745,
+    "p_le_0": 1.0,
+    "mcnemar_seed42": {
+      "a_only_correct": 109,
+      "b_only_correct": 63,
+      "p_value": 0.0006008778810915109
+    }
+  },
+  "Paper model, frozen (Full) vs Paper model, frozen CNN-only (A1)": {
+    "delta_macro_f1": 0.035526626291775075,
+    "ci95_low": 0.013797245969480086,
+    "ci95_high": 0.059094763944608115,
+    "p_le_0": 0.0,
+    "mcnemar_seed42": {
+      "a_only_correct": 100,
+      "b_only_correct": 161,
+      "p_value": 0.00020408400998040742
+    }
+  }
+}

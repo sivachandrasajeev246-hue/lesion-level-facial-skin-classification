@@ -1,0 +1,19 @@
+{
+ "Full_vs_A1_bootstrap": {
+  "delta_macro_f1": 0.033807216026127795,
+  "ci95_low": 0.010404549644805128,
+  "ci95_high": 0.056426019067529594,
+  "p_le_0": 0.001
+ },
+ "Full_vs_A3_bootstrap": {
+  "delta_macro_f1": -0.005184949249608972,
+  "ci95_low": -0.02028763028836613,
+  "ci95_high": 0.00992551311234286,
+  "p_le_0": 0.7215
+ },
+ "Full_vs_A1_mcnemar_seed42": {
+  "a_only_correct": 90,
+  "b_only_correct": 161,
+  "p_value": 9.94522904132097e-06
+ }
+}

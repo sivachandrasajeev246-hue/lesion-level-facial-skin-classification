@@ -1,0 +1,30 @@
+{
+  "name": "s50: end-to-end test (detector + Plan A classifier) and explainability figures",
+  "registered": "2026-11-24, before the 1280 px detector finished and before any end-to-end test-fold run",
+  "status_of_test_fold": "split-v2 test fold 0. Disclosed additional use: the classifier's test score (0.856/0.789) is unchanged; this measures the full app pipeline once. No model, threshold or member is chosen on fold 0.",
+  "fixed_choices": {
+    "detector": "whichever of run (640 px) / run1280 (1280 px) has the higher CV fold-4 mAP50 (rule in app/lesion_pipeline.pick_detector)",
+    "detector_confidence": 0.10,
+    "nms_iou": 0.5,
+    "match_rule": "greedy one-to-one matching of detections to hand boxes by IoU >= 0.5 (also report IoU >= 0.3)",
+    "classifier": "Plan A context ensemble (s22: v2_ctx_set_s_sog, v2_ctx_set_cnx, v2_ctx_set_s_l3; 5 seeds), unchanged"
+  },
+  "metrics": {
+    "detection": ["recall (matched hand lesions / all hand lesions), overall and per true class",
+                  "precision (matched detections / all detections)",
+                  "recall by lesion size tercile"],
+    "classification_of_matched": ["accuracy", "macro-F1", "per-class F1",
+                                  "comparison: same lesions classified with their hand boxes (from stored s22 predictions)"],
+    "end_to_end": "accuracy over all hand lesions where a missed lesion counts as wrong"
+  },
+  "figures": {
+    "explanations_use": "hand boxes of test-fold photos (explaining the paper model as evaluated)",
+    "example_selection_rule": "deterministic, no cherry-picking: per class, the correctly classified test lesion with the highest ensemble probability; for blackhead and darkspot also the misclassified lesion with the highest wrong-class probability; ties broken by row index",
+    "photo_selection_rule": "detection figure: the 3 test photos with the most distinct true labels (ties: most lesions, then file name), one per source group",
+    "context_example_rule": "fig11 shows the test lesion with the largest absolute leave-one-out influence from a single neighbour (ties: row index), with its photo",
+    "global_explanations": "occlusion contribution of every input block averaged over all test lesions, per predicted class; leave-one-out context influence magnitude averaged per class"
+  },
+  "outputs": ["outputs/results/e2e_test.json", "outputs/results/e2e_test_per_class.csv",
+              "Doc/paper/figures/fig9_app_detection.png/.pdf", "fig10_gradcam.png/.pdf",
+              "fig11_context_influence.png/.pdf", "fig12_input_contributions.png/.pdf"]
+}

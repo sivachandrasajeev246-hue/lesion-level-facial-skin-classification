@@ -1,0 +1,12 @@
+model,kind,accuracy,macro_f1,weighted_f1,macro_recall,f1_acne,f1_blackhead,f1_darkspot,f1_freckle,f1_nodules,f1_skinredness,recall_acne,recall_blackhead,recall_darkspot,recall_freckle,recall_nodules,recall_skinredness,macro_f1_std
+"Paper model, frozen (Full)",baseline,0.7446,0.6582,0.7259,0.6421,0.8331,0.3493,0.1817,0.958,0.6473,0.9798,0.8902,0.2745,0.1473,0.9543,0.6259,0.9605,0.0103
+"Paper model, frozen CNN-only (A1)",baseline,0.7281,0.6227,0.7011,0.6102,0.8161,0.2254,0.1539,0.9542,0.6213,0.9651,0.8882,0.1556,0.1091,0.9522,0.6006,0.9556,0.0043
+Paper model + T1-T5,baseline,0.7713,0.721,0.7703,0.7144,0.8589,0.5056,0.3772,0.9574,0.6804,0.9464,0.8661,0.4484,0.4018,0.9674,0.6718,0.9309,0.012
+"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",crop-only (paper backbone) (mean of 5 seeds),0.8158,0.7588,0.82,0.7646,0.9102,0.5338,0.4139,0.969,0.7491,0.9767,0.9001,0.4732,0.5,0.9989,0.7301,0.9852,0.0047
+"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug [5-seed ensemble]",crop-only (paper backbone),0.833,0.7747,0.8345,0.7754,0.9223,0.5538,0.4453,0.9659,0.7669,0.9939,0.9205,0.4706,0.5091,1.0,0.752,1.0,
+"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",context (mean of 5 seeds),0.8559,0.7892,0.8515,0.7821,0.946,0.6378,0.4264,0.9968,0.7663,0.9619,0.9677,0.5556,0.4236,0.9989,0.7491,0.9975,0.0237
+"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer) [5-seed ensemble]",context,0.8653,0.8089,0.8612,0.7924,0.9444,0.6923,0.4313,0.9973,0.794,0.9939,0.9681,0.5882,0.4136,1.0,0.7847,1.0,
+Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),crop-only (mean of 5 seeds),0.8238,0.7507,0.8214,0.7447,0.918,0.5452,0.3744,0.9722,0.7509,0.9438,0.9339,0.4824,0.3882,0.9989,0.7264,0.9383,0.0132
+Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP) [5-seed ensemble],crop-only,0.833,0.7614,0.8306,0.7507,0.9241,0.5615,0.3868,0.9735,0.7662,0.956,0.9401,0.4771,0.4,1.0,0.7488,0.9383,
+Ablation: improved MobileNetV2 without handcrafted features,ablation (mean of 5 seeds),0.8293,0.7721,0.8314,0.7752,0.9152,0.5625,0.4483,0.9659,0.7702,0.9707,0.9083,0.4863,0.5109,1.0,0.7629,0.9827,0.015
+Ablation: improved MobileNetV2 without handcrafted features [5-seed ensemble],ablation,0.839,0.7819,0.8398,0.7841,0.9235,0.5651,0.4711,0.9684,0.7758,0.9878,0.9205,0.4967,0.5182,1.0,0.7691,1.0,

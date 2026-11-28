@@ -1,0 +1,25 @@
+{
+  "written": "2026-10-30, before any of these configs was trained in final mode or scored on the test fold",
+  "evaluation": "second, post-hoc use of the split-v2 test fold (fold_v2 0); first use = s22 (2026-10-29)",
+  "seeds": [
+    42,
+    52,
+    62
+  ],
+  "reference": {
+    "Improved MobileNetV2 (main, s22)": "ft:v2_mnv2_dual (s22 final runs, same 3 seeds)",
+    "baseline": "Paper model + T1-T5"
+  },
+  "models": {
+    "ConvNeXt-T + features": "bb_convnext",
+    "ConvNeXt-T, no features": "bb_convnext_nohc",
+    "Swin-T + features": "bb_swin",
+    "Swin-T, no features": "bb_swin_nohc",
+    "DINOv2-S + features": "bb_dinov2",
+    "DINOv2-S, no features": "bb_dinov2_nohc",
+    "EfficientNet-B0 + features": "bb_effb0",
+    "EfficientNet-B0, no features": "bb_effb0_nohc"
+  },
+  "comparisons": "every model vs the main model and vs the paper model + T1-T5 (photo-cluster bootstrap, McNemar)",
+  "rule": "all models reported; no test-based selection; CV results (screen_backbones.csv) decide any later choice"
+}

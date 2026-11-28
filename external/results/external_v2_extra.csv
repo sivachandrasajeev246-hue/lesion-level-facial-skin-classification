@@ -1,0 +1,25 @@
+set,model,subset,n_rois,agree_classes,coarse_acc,coarse_mF1,coarse_ci95_low,coarse_ci95_high,agree_mF1,agree_ci95_low,agree_ci95_high,ens_coarse_acc,ens_coarse_mF1,ens_agree_mF1
+v2,"Paper model, frozen (Full)",main,390,blackhead+freckle+skinredness,0.9682,0.9413,0.9027,0.9742,0.7235,0.6088,0.8065,,,
+v2,"Paper model, frozen (Full)",acne04,633,blackhead,1.0,1.0,1.0,1.0,0.6081,0.5418,0.6693,,,
+v2,"Paper model, frozen (Full)",all,1023,blackhead+freckle+skinredness,0.9879,0.9447,0.9097,0.974,0.7924,0.7475,0.83,,,
+v2,"Paper model, frozen (Full)",main+whiteheads,566,blackhead+freckle+skinredness,0.9781,0.9431,0.9073,0.9735,0.719,0.6097,0.803,,,
+v2,"Paper model, frozen CNN-only (A1)",main,390,blackhead+freckle+skinredness,0.9682,0.9412,0.9,0.975,0.685,0.5958,0.756,,,
+v2,"Paper model, frozen CNN-only (A1)",acne04,633,blackhead,1.0,1.0,1.0,1.0,0.4416,0.3662,0.5127,,,
+v2,"Paper model, frozen CNN-only (A1)",all,1023,blackhead+freckle+skinredness,0.9879,0.9447,0.907,0.9764,0.7397,0.6935,0.7769,,,
+v2,"Paper model, frozen CNN-only (A1)",main+whiteheads,566,blackhead+freckle+skinredness,0.9781,0.9431,0.9053,0.9754,0.6787,0.5964,0.7502,,,
+v2,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",main,390,blackhead+freckle+skinredness,0.9841,0.9758,0.9527,0.9936,0.8187,0.7393,0.8802,0.9872,0.9824,0.8122
+v2,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",acne04,633,blackhead,1.0,1.0,1.0,1.0,0.742,0.6823,0.7952,1.0,1.0,0.7788
+v2,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",all,1023,blackhead+freckle+skinredness,0.9939,0.978,0.9577,0.9942,0.8746,0.8458,0.8996,0.9951,0.9844,0.8872
+v2,"Improved MobileNetV2 (main): FT, dual crop + core features + LA + group-w + colour aug",main+whiteheads,566,blackhead+freckle+skinredness,0.989,0.977,0.9565,0.9935,0.8103,0.7308,0.8698,0.9912,0.9835,0.8048
+v2,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",main,390,blackhead+freckle+skinredness,0.9856,0.9794,0.9574,0.9961,0.8163,0.6811,0.9065,0.9923,0.9894,0.806
+v2,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",acne04,633,blackhead,0.9994,0.9997,0.9992,1.0,0.7199,0.6581,0.7747,1.0,1.0,0.7478
+v2,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",all,1023,blackhead+freckle+skinredness,0.9941,0.9803,0.9596,0.9949,0.87,0.8378,0.9007,0.9971,0.9906,0.8825
+v2,"Context ensemble (set transformer; DINOv2-S+SoG, ConvNeXt-T, DINOv2-S 3-layer)",main+whiteheads,566,blackhead+freckle+skinredness,0.9894,0.9792,0.9591,0.996,0.8031,0.6737,0.895,0.9912,0.9837,0.7963
+v2,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),main,390,blackhead+freckle+skinredness,0.9872,0.981,0.9624,0.9941,0.8264,0.7112,0.9087,0.9897,0.9858,0.8338
+v2,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),acne04,633,blackhead,1.0,1.0,1.0,1.0,0.7216,0.6633,0.7752,1.0,1.0,0.7284
+v2,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),all,1023,blackhead+freckle+skinredness,0.9951,0.9828,0.9661,0.9945,0.8743,0.8442,0.9022,0.9961,0.9874,0.8816
+v2,Crop-only ensemble (frozen DINOv2-S / DINOv2-S+ConvNeXt-T MLP),main+whiteheads,566,blackhead+freckle+skinredness,0.9901,0.9802,0.9635,0.9927,0.8121,0.7058,0.8957,0.9929,0.9867,0.8244
+v2,Ablation: improved MobileNetV2 without handcrafted features,main,390,blackhead+freckle+skinredness,0.9841,0.9776,0.9559,0.9943,0.8357,0.7549,0.8981,0.9846,0.979,0.8326
+v2,Ablation: improved MobileNetV2 without handcrafted features,acne04,633,blackhead,1.0,1.0,1.0,1.0,0.7578,0.6961,0.8126,1.0,1.0,0.7764
+v2,Ablation: improved MobileNetV2 without handcrafted features,all,1023,blackhead+freckle+skinredness,0.9939,0.9799,0.9598,0.9939,0.8841,0.8571,0.9101,0.9941,0.9814,0.8889
+v2,Ablation: improved MobileNetV2 without handcrafted features,main+whiteheads,566,blackhead+freckle+skinredness,0.989,0.9789,0.9595,0.9943,0.8224,0.7423,0.8843,0.9894,0.9803,0.8215

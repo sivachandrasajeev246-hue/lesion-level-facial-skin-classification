@@ -1,0 +1,9 @@
+{
+  "written": "2026-11-04, before any 448 px embedding or CV run",
+  "question": "does a 448 px input improve the s40 re-selected context ensemble (DINOv2-B + DINOv2-S/SoG)?",
+  "change": "only the crop resolution of the frozen embeddings (224 -> 448); windows, pooling, set transformer, tabular features, seeds and training settings unchanged",
+  "data": "split v2 CV folds 1-4, 5 seeds; fold_v2 0 (test) is never scored in this step",
+  "metric": "pooled out-of-fold macro-F1 of the 2-member ensemble (s15_ensemble.score); photo-bootstrap 95% CI of the 448 - 224 difference (s04.cluster_bootstrap, 2000 resamples)",
+  "rule": "adopt 448 px only if the difference is >= +0.01 AND the 95% CI lower bound is > 0; otherwise drop it",
+  "after": "no test-fold evaluation in this step; whether to report CV only or open the test fold is decided by the user after seeing this result"
+}

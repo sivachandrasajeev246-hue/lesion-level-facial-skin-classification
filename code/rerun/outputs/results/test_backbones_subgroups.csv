@@ -1,0 +1,81 @@
+breakdown,group,n,model,accuracy,macro_f1
+lesion_size,large(>=64px),282,Paper model + T1-T5,0.9125,0.4855
+lesion_size,large(>=64px),282,"Improved MobileNetV2 (main, s22)",0.9314,0.5085
+lesion_size,large(>=64px),282,ConvNeXt-T + features,0.9184,0.5732
+lesion_size,large(>=64px),282,"ConvNeXt-T, no features",0.9137,0.5161
+lesion_size,large(>=64px),282,Swin-T + features,0.9232,0.4755
+lesion_size,large(>=64px),282,"Swin-T, no features",0.9385,0.5891
+lesion_size,large(>=64px),282,DINOv2-S + features,0.909,0.4262
+lesion_size,large(>=64px),282,"DINOv2-S, no features",0.9279,0.5118
+lesion_size,large(>=64px),282,EfficientNet-B0 + features,0.9291,0.4467
+lesion_size,large(>=64px),282,"EfficientNet-B0, no features",0.9385,0.4905
+lesion_size,small(<64px),2532,Paper model + T1-T5,0.755,0.5466
+lesion_size,small(<64px),2532,"Improved MobileNetV2 (main, s22)",0.8125,0.6353
+lesion_size,small(<64px),2532,ConvNeXt-T + features,0.8116,0.7259
+lesion_size,small(<64px),2532,"ConvNeXt-T, no features",0.8194,0.669
+lesion_size,small(<64px),2532,Swin-T + features,0.8295,0.6942
+lesion_size,small(<64px),2532,"Swin-T, no features",0.8174,0.639
+lesion_size,small(<64px),2532,DINOv2-S + features,0.7984,0.5905
+lesion_size,small(<64px),2532,"DINOv2-S, no features",0.8221,0.6303
+lesion_size,small(<64px),2532,EfficientNet-B0 + features,0.8121,0.6418
+lesion_size,small(<64px),2532,"EfficientNet-B0, no features",0.8117,0.6069
+skin_tone_ITA,brown/dark(<10),942,Paper model + T1-T5,0.7994,0.711
+skin_tone_ITA,brown/dark(<10),942,"Improved MobileNetV2 (main, s22)",0.8393,0.7503
+skin_tone_ITA,brown/dark(<10),942,ConvNeXt-T + features,0.8301,0.7549
+skin_tone_ITA,brown/dark(<10),942,"ConvNeXt-T, no features",0.8386,0.759
+skin_tone_ITA,brown/dark(<10),942,Swin-T + features,0.8677,0.789
+skin_tone_ITA,brown/dark(<10),942,"Swin-T, no features",0.8563,0.7688
+skin_tone_ITA,brown/dark(<10),942,DINOv2-S + features,0.8574,0.7666
+skin_tone_ITA,brown/dark(<10),942,"DINOv2-S, no features",0.8447,0.7329
+skin_tone_ITA,brown/dark(<10),942,EfficientNet-B0 + features,0.8475,0.7592
+skin_tone_ITA,brown/dark(<10),942,"EfficientNet-B0, no features",0.8432,0.7593
+skin_tone_ITA,intermediate(28-41),526,Paper model + T1-T5,0.7548,0.7157
+skin_tone_ITA,intermediate(28-41),526,"Improved MobileNetV2 (main, s22)",0.8333,0.7858
+skin_tone_ITA,intermediate(28-41),526,ConvNeXt-T + features,0.8295,0.7372
+skin_tone_ITA,intermediate(28-41),526,"ConvNeXt-T, no features",0.839,0.7531
+skin_tone_ITA,intermediate(28-41),526,Swin-T + features,0.8416,0.7785
+skin_tone_ITA,intermediate(28-41),526,"Swin-T, no features",0.839,0.8
+skin_tone_ITA,intermediate(28-41),526,DINOv2-S + features,0.794,0.7074
+skin_tone_ITA,intermediate(28-41),526,"DINOv2-S, no features",0.8454,0.7837
+skin_tone_ITA,intermediate(28-41),526,EfficientNet-B0 + features,0.8251,0.7943
+skin_tone_ITA,intermediate(28-41),526,"EfficientNet-B0, no features",0.8302,0.7998
+skin_tone_ITA,light(41-55),448,Paper model + T1-T5,0.7515,0.611
+skin_tone_ITA,light(41-55),448,"Improved MobileNetV2 (main, s22)",0.8132,0.6174
+skin_tone_ITA,light(41-55),448,ConvNeXt-T + features,0.8289,0.6478
+skin_tone_ITA,light(41-55),448,"ConvNeXt-T, no features",0.8371,0.664
+skin_tone_ITA,light(41-55),448,Swin-T + features,0.849,0.6996
+skin_tone_ITA,light(41-55),448,"Swin-T, no features",0.8318,0.708
+skin_tone_ITA,light(41-55),448,DINOv2-S + features,0.8006,0.6674
+skin_tone_ITA,light(41-55),448,"DINOv2-S, no features",0.8371,0.7398
+skin_tone_ITA,light(41-55),448,EfficientNet-B0 + features,0.8289,0.726
+skin_tone_ITA,light(41-55),448,"EfficientNet-B0, no features",0.8333,0.7428
+skin_tone_ITA,nan,45,Paper model + T1-T5,0.9852,0.982
+skin_tone_ITA,nan,45,"Improved MobileNetV2 (main, s22)",1.0,1.0
+skin_tone_ITA,nan,45,ConvNeXt-T + features,1.0,1.0
+skin_tone_ITA,nan,45,"ConvNeXt-T, no features",1.0,1.0
+skin_tone_ITA,nan,45,Swin-T + features,1.0,1.0
+skin_tone_ITA,nan,45,"Swin-T, no features",1.0,1.0
+skin_tone_ITA,nan,45,DINOv2-S + features,1.0,1.0
+skin_tone_ITA,nan,45,"DINOv2-S, no features",1.0,1.0
+skin_tone_ITA,nan,45,EfficientNet-B0 + features,1.0,1.0
+skin_tone_ITA,nan,45,"EfficientNet-B0, no features",1.0,1.0
+skin_tone_ITA,tan(10-28),600,Paper model + T1-T5,0.775,0.6306
+skin_tone_ITA,tan(10-28),600,"Improved MobileNetV2 (main, s22)",0.84,0.7486
+skin_tone_ITA,tan(10-28),600,ConvNeXt-T + features,0.8306,0.6306
+skin_tone_ITA,tan(10-28),600,"ConvNeXt-T, no features",0.8328,0.6368
+skin_tone_ITA,tan(10-28),600,Swin-T + features,0.8378,0.7122
+skin_tone_ITA,tan(10-28),600,"Swin-T, no features",0.8244,0.6993
+skin_tone_ITA,tan(10-28),600,DINOv2-S + features,0.7972,0.7048
+skin_tone_ITA,tan(10-28),600,"DINOv2-S, no features",0.8361,0.6508
+skin_tone_ITA,tan(10-28),600,EfficientNet-B0 + features,0.83,0.7427
+skin_tone_ITA,tan(10-28),600,"EfficientNet-B0, no features",0.8233,0.7393
+skin_tone_ITA,very light(>55),253,Paper model + T1-T5,0.6838,0.5821
+skin_tone_ITA,very light(>55),253,"Improved MobileNetV2 (main, s22)",0.7022,0.6178
+skin_tone_ITA,very light(>55),253,ConvNeXt-T + features,0.7154,0.6288
+skin_tone_ITA,very light(>55),253,"ConvNeXt-T, no features",0.7167,0.6384
+skin_tone_ITA,very light(>55),253,Swin-T + features,0.6825,0.591
+skin_tone_ITA,very light(>55),253,"Swin-T, no features",0.6877,0.6027
+skin_tone_ITA,very light(>55),253,DINOv2-S + features,0.6746,0.5885
+skin_tone_ITA,very light(>55),253,"DINOv2-S, no features",0.7167,0.6565
+skin_tone_ITA,very light(>55),253,EfficientNet-B0 + features,0.6785,0.6037
+skin_tone_ITA,very light(>55),253,"EfficientNet-B0, no features",0.6983,0.627
